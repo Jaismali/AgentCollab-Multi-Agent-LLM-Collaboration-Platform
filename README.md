@@ -32,11 +32,6 @@ The platform follows a modular full-stack design:
 - Docker (Containerization)
 - Logging & Visualization Tools
 
-### 📈 Future Improvements
-- Advanced consensus algorithms
-- Distributed agent scaling
-- Integration with cloud-based LLMs
-- Enhanced analytics dashboard
 
 ### 🤝 Contribution
 Contributions, ideas, and feedback are welcome!
